@@ -1,0 +1,49 @@
+# Enan Sabah
+
+> Project manager and developer in Dubai, United Arab Emirates. Leads AI, web and mobile projects for government and business clients, writes code alongside the team, and has released open-source Android systems and Linux kernels since 2017. Also known as Anan Jaser and ananjaser1211.
+
+Speaks Arabic (native) and English (fluent). Project Manager at Innoventures (formerly DTERA) and OTE Manager at Esaal Technology Solutions, both since 2024.
+
+## Pages
+
+- [Home](https://ananjaser.com/): AI systems, products, open-source work and experience
+- [Contact](https://ananjaser.com/contact.html): contact form and profiles
+
+## AI systems and agents
+
+- Personal assistant: an AI operator run from Telegram that works with three different AIs and looks after servers, research, projects and a home lab
+- Security watch: nightly checks of code, servers and containers, with fixes prepared for review
+- Sidekick: helps a coach run discovery sessions, with a live transcript in Arabic and English and suggested next questions
+- Presentation studio: turns a brand kit into templates, editable PowerPoint files and PDFs
+- CV screening, tender finder, proposal writer and meeting minutes
+
+## Products
+
+- AI adoption in government: discovery sessions, bilingual learning, platform launch and leadership dashboards
+- Creator analytics platform: helps marketing agencies choose creators, track campaigns and send reports (private project)
+- Digital receipts at Esaal: Windows printer driver in C and C++, Odoo point-of-sale plugin, hosted Odoo and a Flutter app
+
+## Open source
+
+- [WinDots](https://github.com/ananjaser1211/WinDots): A drawer for Windows 11 with media controls, lyrics, a calendar and system meters
+- [FloydROM](https://github.com/ananjaser1211/FloydT_Reports): Android 13 and One UI 5.1 for the Galaxy S9 series and Note9
+- [FloydQ](https://github.com/ananjaser1211/FloydQ_Reports): Android 10 and One UI 2.5 for the Galaxy S7 series
+- [Cronos kernel](https://github.com/ananjaser1211/Cronos_8890): Linux kernel for the Galaxy S7 series
+- [Helios kernel](https://github.com/ananjaser1211/Helios_7870): Linux kernel for Exynos 7870 phones
+- [Apollo kernel](https://github.com/ananjaser1211/Apollo): Linux kernel for the Galaxy S9 series
+- [Refined Kernel](https://github.com/ananjaser1211/Refinedkernel_2): Linux kernel for the Galaxy J5 and J7 (2017)
+- [Bootloader recovery](https://github.com/ananjaser1211/exynos8890-exynos-usbdl-recovery): Repairs Galaxy S7 phones that no longer start
+- [macOS on an HP gaming laptop](https://github.com/ananjaser1211/Opencore-HP-Pavilion-Gaming-15-cx0056wm): OpenCore setup for the HP Pavilion Gaming 15
+
+## Skills
+
+- Code: Python, TypeScript, Dart, C, C++, C#, Bash, Java
+- Web and mobile: FastAPI, React, Next.js, Flutter, PostgreSQL
+- Systems: AWS, Docker, Odoo, WordPress
+
+## Profiles
+
+- [GitHub](https://github.com/ananjaser1211)
+- [LinkedIn](https://www.linkedin.com/in/enan-sabbah-136172206/)
+- [X](https://twitter.com/ananjaser1211)
+- [Telegram](https://telegram.me/anan1211)
